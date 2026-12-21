@@ -1,90 +1,26 @@
-import { Github, MessageSquare, Layers, Heart } from 'lucide-react';
-import { Link } from 'react-router-dom';
+﻿import { Link } from 'react-router-dom';
 
 export const Footer = () => {
-  const currentYearIST = new Intl.DateTimeFormat('en-IN', { timeZone: 'Asia/Kolkata', year: 'numeric' }).format(new Date());
+  const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-zinc-50 border-t border-zinc-200/60 pt-16 md:pt-20 pb-10 px-6 md:px-12">
-      <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-12 md:gap-8 mb-16 md:mb-20 text-center md:text-left">
-        {/* Brand Section */}
-        <div className="flex flex-col items-center md:items-start">
-          <div className="flex items-center gap-2.5 mb-6 h-8">
-            <span className="text-xl font-bold tracking-tight text-zinc-950">Curixo AI</span>
-          </div>
-          <p className="text-zinc-500 text-sm leading-relaxed font-medium max-w-[240px]">
-            The intelligent career acceleration platform. We build tools that give candidates an unfair advantage.
+    <footer className="border-t border-[#334155]/15 bg-[#F8FAFC] px-6 py-8">
+      <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 sm:flex-row sm:items-center">
+        <div>
+          <p className="font-semibold text-[#0F172A]">ResumeMate</p>
+          <p className="mt-1 max-w-sm text-sm leading-relaxed text-[#334155]">
+            Prepare for your next opportunity with practical tools for resumes, ATS checks, and interview practice.
           </p>
         </div>
-
-        {/* Pages Section */}
-        <div className="flex flex-col items-center md:items-start">
-          <h4 className="text-zinc-950 font-bold mb-6 tracking-tight flex items-center gap-2 h-8">
-            <Layers className="w-5 h-5 text-zinc-400" /> Pages
-          </h4>
-          <ul className="space-y-4 text-sm text-zinc-500 font-medium">
-            <li><Link to="/about" className="hover:text-zinc-950 transition-colors">About Us</Link></li>
-            <li><Link to="/privacy-policy" className="hover:text-zinc-950 transition-colors">Privacy Policy</Link></li>
-            <li><Link to="/terms-of-service" className="hover:text-zinc-950 transition-colors">Terms of Service</Link></li>
-            <li><Link to="/contact" className="hover:text-zinc-950 transition-colors">Contact</Link></li>
-          </ul>
-        </div>
-
-        {/* Feedback Section */}
-        <div className="flex flex-col items-center md:items-start">
-          <h4 className="text-zinc-950 font-bold mb-6 tracking-tight flex items-center gap-2 h-8">
-            <MessageSquare className="w-5 h-5 text-zinc-400" /> Feedback
-          </h4>
-          <p className="text-zinc-500 text-sm mb-6 font-medium leading-relaxed max-w-[240px]">
-            Your ideas help us improve. We value your feedback on how to make Curixo AI better for everyone.
-          </p>
-          <a
-            href="https://forms.gle/QbRGa7T185AoYty37"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 text-sm font-bold bg-violet-600 text-white px-5 py-2.5 rounded-full hover:bg-violet-700 transition-all shadow-lg shadow-violet-600/10 active:scale-95 group text-center"
-          >
-            <MessageSquare className="w-4 h-4" />
-            Give Feedback
-            <span className="transform transition-transform group-hover:translate-x-1">→</span>
-          </a>
-        </div>
-
-        {/* Open Source Section */}
-        <div className="flex flex-col items-center md:items-start">
-          <h4 className="text-zinc-950 font-bold mb-6 tracking-tight flex items-center gap-2 h-8">
-            <Github className="w-5 h-5 text-zinc-400" /> Open Source
-          </h4>
-          <p className="text-zinc-500 text-sm mb-6 font-medium leading-relaxed max-w-[240px]">
-            Curixo AI is built for the community. We're open source and welcome contributions to make career growth accessible.
-          </p>
-          <a
-            href="https://github.com/ajaykeshri881/CURIXO-AI-Powered-Career-Platform"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 text-sm font-bold bg-zinc-950 text-white px-5 py-2.5 rounded-full hover:bg-zinc-800 transition-all shadow-lg shadow-zinc-900/10 hover:shadow-zinc-900/20 active:scale-95"
-          >
-            <Github className="w-4 h-4" />
-            GitHub Repository
-          </a>
-        </div>
+        <nav aria-label="Footer" className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-[#334155]">
+          <Link className="hover:text-[#0D9488]" to="/resume-builder">Resume Builder</Link>
+          <Link className="hover:text-[#0D9488]" to="/ats-check">ATS Check</Link>
+          <Link className="hover:text-[#0D9488]" to="/interview-prep">Interview Preparation</Link>
+          <Link className="hover:text-[#0D9488]" to="/about">About</Link>
+        </nav>
       </div>
-
-      <div className="max-w-7xl mx-auto pt-8 border-t border-zinc-200/60 flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
-        <p className="text-zinc-400 font-medium text-sm">© {currentYearIST} Curixo AI. All rights reserved.</p>
-        <div className="flex items-center gap-1.5 text-zinc-500 text-sm font-medium">
-          <span>Crafted with</span>
-          <Heart className="w-4 h-4 text-rose-500 fill-rose-500 animate-pulse" />
-          <span>by</span>
-          <a
-            href="https://www.linkedin.com/in/ajaykeshri881"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-zinc-950 font-bold hover:text-violet-600 transition-colors border-b border-zinc-200 hover:border-violet-200 pb-0.5"
-          >
-            Ajay Keshri
-          </a>
-        </div>
+      <div className="mx-auto mt-6 max-w-7xl border-t border-[#334155]/15 pt-4 text-xs text-[#334155]">
+        © {currentYear} ResumeMate. All rights reserved.
       </div>
     </footer>
   );

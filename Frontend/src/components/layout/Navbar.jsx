@@ -3,7 +3,6 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X, ChevronRight } from 'lucide-react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { useAuth } from '../../context/AuthContext';
-import logo from '../../assets/logo.svg';
 
 export const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -44,11 +43,6 @@ export const Navbar = () => {
     }
   };
 
-  const unauthLinks = [
-    { name: 'Features', href: '/#features' },
-    { name: 'Workflow', href: '/#how-it-works' },
-  ];
-
   const authLinks = [
     { name: 'Dashboard', href: '/dashboard' },
     { name: 'ATS Scan', href: '/ats-check' },
@@ -56,7 +50,7 @@ export const Navbar = () => {
     { name: 'Resume AI', href: '/resume-builder' },
   ];
 
-  const displayLinks = user ? authLinks : unauthLinks;
+  const displayLinks = user ? authLinks : [];
 
   // Always apply glassmorphism on interior pages, or when scrolled on home page
   const glassEffect = (!isHome || scrolled)
@@ -70,9 +64,8 @@ export const Navbar = () => {
         {/* Logo - Left */}
         <div className="flex-1 flex items-center">
           <Link to="/" className="flex items-center gap-2.5 group cursor-pointer" onClick={() => window.scrollTo(0, 0)}>
-            <img src={logo} alt="Curixo AI" className="w-8 h-8 object-contain transition-transform group-hover:scale-105" />
-            <span className="text-xl font-black tracking-tight text-zinc-950">
-              Curixo AI
+            <span className="text-xl font-black tracking-tight text-[#0F172A]">
+              ResumeMate
             </span>
           </Link>
         </div>

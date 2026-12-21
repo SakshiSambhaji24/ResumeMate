@@ -2,9 +2,9 @@ import React from 'react';
 import { Helmet } from 'react-helmet-async';
 
 const SEO = ({ title, description, keywords, path = '' }) => {
-  const siteTitle = 'Curixo AI - AI-Powered Career Platform';
+  const siteTitle = 'ResumeMate - AI-Powered Career Platform';
   const fullTitle = title ? `${title} | ${siteTitle}` : siteTitle;
-  const defaultDescription = 'Create ATS-friendly resumes, scan your resume against job descriptions, and prepare for interviews with Curixo AI.';
+  const defaultDescription = 'Create ATS-friendly resumes, scan your resume against job descriptions, and prepare for interviews with ResumeMate.';
   const defaultKeywords = 'AI resume builder, ATS checker, interview preparation, career platform, resume optimization';
   const baseUrl = import.meta.env.VITE_APP_URL || 'https://curixoai.ajaykeshri.com';
   const pageUrl = `${baseUrl}${path}`;

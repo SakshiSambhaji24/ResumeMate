@@ -417,7 +417,7 @@ export default function ResumeBuilder() {
   };
 
   return (
-    <div className="min-h-screen bg-[#FAFAFC] text-zinc-900 font-sans selection:bg-emerald-200 selection:text-emerald-900 flex flex-col overflow-x-hidden">
+    <div className="min-h-screen bg-[#F8FAFC] text-zinc-900 font-sans selection:bg-teal-200 selection:text-teal-900 flex flex-col overflow-x-hidden">
       <SEO title="AI Resume Builder" description="Instantly generate a professional, highly-optimized, and ATS-friendly PDF resume crafted exactly to your specifications." path="/resume-builder" />
       <Navbar />
 
@@ -430,13 +430,13 @@ export default function ResumeBuilder() {
             exit={{ opacity: 0 }}
             className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-white/70 backdrop-blur-md"
           >
-            <div className="bg-white px-8 py-10 rounded-[2rem] shadow-2xl border border-emerald-100 flex flex-col items-center max-w-sm w-full relative overflow-hidden">
-              <div className="absolute inset-0 bg-gradient-to-tr from-emerald-50 to-teal-50 opacity-50" />
+            <div className="bg-white px-8 py-10 rounded-[2rem] shadow-2xl border border-teal-100 flex flex-col items-center max-w-sm w-full relative overflow-hidden">
+              <div className="absolute inset-0 bg-gradient-to-tr from-teal-50 to-teal-50 opacity-50" />
               <div className="relative z-10 flex flex-col items-center">
                 <div className="w-20 h-20 mb-6 relative">
-                  <div className="absolute inset-0 border-4 border-emerald-100 rounded-full" />
-                  <div className="absolute inset-0 border-4 border-emerald-500 rounded-full border-t-transparent animate-spin" />
-                  <div className="absolute inset-0 flex items-center justify-center text-emerald-600">
+                  <div className="absolute inset-0 border-4 border-teal-100 rounded-full" />
+                  <div className="absolute inset-0 border-4 border-teal-500 rounded-full border-t-transparent animate-spin" />
+                  <div className="absolute inset-0 flex items-center justify-center text-teal-600">
                     <Zap className="w-8 h-8 animate-pulse" />
                   </div>
                 </div>
@@ -453,7 +453,7 @@ export default function ResumeBuilder() {
                       animate={{ opacity: 1, y: 0 }}
                       exit={{ opacity: 0, y: -10 }}
                       transition={{ duration: 0.3 }}
-                      className="text-sm font-semibold text-emerald-700 text-center"
+                      className="text-sm font-semibold text-teal-700 text-center"
                     >
                       {loadingMessage}
                     </motion.p>
@@ -461,7 +461,7 @@ export default function ResumeBuilder() {
                 </div>
 
                 <div className="mt-6 flex items-center justify-center">
-                  <span className="px-3 py-1 bg-emerald-50 rounded-full text-[10px] font-bold text-emerald-500 uppercase tracking-widest border border-emerald-100/50 shadow-sm">
+                  <span className="px-3 py-1 bg-teal-50 rounded-full text-[10px] font-bold text-teal-500 uppercase tracking-widest border border-teal-100/50 shadow-sm">
                     This usually takes 1–2 minutes.
                   </span>
                 </div>
@@ -484,30 +484,30 @@ export default function ResumeBuilder() {
       />
 
       {/* Soft Glowing Orbs */}
-      <div className="fixed top-[-10%] left-[-10%] w-[500px] h-[500px] bg-emerald-400/20 rounded-full blur-[100px] pointer-events-none z-0" />
+      <div className="fixed top-[-10%] left-[-10%] w-[500px] h-[500px] bg-teal-400/20 rounded-full blur-[100px] pointer-events-none z-0" />
       <div className="fixed bottom-[-10%] right-[-5%] w-[600px] h-[600px] bg-sky-400/10 rounded-full blur-[120px] pointer-events-none z-0" />
 
       <main className={`relative ${isFullscreen ? 'z-[100]' : 'z-10'} flex-grow max-w-6xl mx-auto w-full px-4 sm:px-6 pt-32 md:pt-40 pb-20`}>
         <div className="mb-6 text-center md:text-left">
           <h1 className="text-3xl md:text-4xl font-extrabold tracking-tight text-slate-900 flex flex-col md:flex-row items-center md:items-baseline gap-2 md:gap-3">
-            <FileText className="hidden md:block text-emerald-600 w-10 h-10 translate-y-1" strokeWidth={3} />
+            <FileText className="hidden md:block text-teal-600 w-10 h-10 translate-y-1" strokeWidth={3} />
             <span>AI</span>
-            <span className="bg-clip-text text-transparent bg-gradient-to-r from-emerald-600 to-teal-600">Resume Builder</span>
+            <span className="bg-clip-text text-transparent bg-gradient-to-r from-teal-600 to-teal-600">Resume Builder</span>
           </h1>
           <p className="mt-4 text-slate-600 text-base md:text-lg max-w-2xl mx-auto md:mx-0 font-medium leading-relaxed">
             Fill in the details below to instantly generate a professional, highly-optimized, and ATS-friendly PDF resume crafted exactly to your specifications.
           </p>
 
-          <div className="mt-5 rounded-2xl border border-emerald-200 bg-emerald-50/80 p-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 shadow-sm">
+          <div className="mt-5 rounded-2xl border border-teal-200 bg-teal-50/80 p-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 shadow-sm">
             <div>
-              <p className="text-sm sm:text-base font-extrabold text-emerald-900">Already have a resume?</p>
-              <p className="text-xs sm:text-sm font-medium text-emerald-800 mt-1">
+              <p className="text-sm sm:text-base font-extrabold text-teal-900">Already have a resume?</p>
+              <p className="text-xs sm:text-sm font-medium text-teal-800 mt-1">
                 Check ATS score, identify missing keywords, and improve your resume instantly.
               </p>
             </div>
             <Link
               to="/ats-check"
-              className="inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-2.5 text-sm font-bold transition-colors shadow-lg shadow-emerald-600/20"
+              className="inline-flex items-center justify-center gap-2 rounded-xl bg-teal-600 hover:bg-teal-700 text-white px-4 py-2.5 text-sm font-bold transition-colors shadow-lg shadow-teal-600/20"
             >
               Check & Improve Resume
               <ArrowRight size={16} />
@@ -533,7 +533,7 @@ export default function ResumeBuilder() {
                   {/* Background Line */}
                   <div className="absolute left-0 top-1/2 -translate-y-1/2 w-full h-[3px] bg-slate-200 rounded-full -z-10"></div>
                   {/* Active Line */}
-                  <div className="absolute left-0 top-1/2 -translate-y-1/2 h-[3px] bg-emerald-500 rounded-full -z-10 transition-all duration-500" style={{ width: `${((currentStep - 1) / 3) * 100}%` }}></div>
+                  <div className="absolute left-0 top-1/2 -translate-y-1/2 h-[3px] bg-teal-500 rounded-full -z-10 transition-all duration-500" style={{ width: `${((currentStep - 1) / 3) * 100}%` }}></div>
 
                   {[
                     { num: 1, label: 'Basics' },
@@ -549,12 +549,12 @@ export default function ResumeBuilder() {
                           else if (step.num === currentStep + 1 && validateStep()) setCurrentStep(step.num);
                         }}
                         className={`w-10 h-10 rounded-full flex items-center justify-center font-bold text-sm transition-all duration-300 border-[3px] shadow-sm
-                          ${currentStep === step.num ? 'bg-white border-emerald-500 text-emerald-600 shadow-md ring-4 ring-emerald-500/10' : 
-                            currentStep > step.num ? 'bg-emerald-500 border-emerald-500 text-white hover:bg-emerald-600' : 'bg-slate-50 border-slate-200 text-slate-400'}`}
+                          ${currentStep === step.num ? 'bg-white border-teal-500 text-teal-600 shadow-md ring-4 ring-teal-500/10' : 
+                            currentStep > step.num ? 'bg-teal-500 border-teal-500 text-white hover:bg-teal-600' : 'bg-slate-50 border-slate-200 text-slate-400'}`}
                       >
                         {currentStep > step.num ? <CheckCircle2 size={18} /> : step.num}
                       </button>
-                      <span className={`absolute mt-12 text-[11px] whitespace-nowrap sm:text-xs font-bold uppercase tracking-wider ${currentStep === step.num ? 'text-emerald-700' : currentStep > step.num ? 'text-slate-700' : 'text-slate-400'}`}>
+                      <span className={`absolute mt-12 text-[11px] whitespace-nowrap sm:text-xs font-bold uppercase tracking-wider ${currentStep === step.num ? 'text-teal-700' : currentStep > step.num ? 'text-slate-700' : 'text-slate-400'}`}>
                         {step.label}
                       </span>
                     </div>
@@ -581,13 +581,13 @@ export default function ResumeBuilder() {
                           Target Job Title <span className="text-red-500">*</span>
                         </label>
                         <div className="relative group">
-                          <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none transition-colors group-focus-within:text-emerald-500">
-                            <FileSignature size={18} className="text-slate-400 group-focus-within:text-emerald-500 transition-colors" />
+                          <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none transition-colors group-focus-within:text-teal-500">
+                            <FileSignature size={18} className="text-slate-400 group-focus-within:text-teal-500 transition-colors" />
                           </div>
                           <input
                             type="text"
                             placeholder="e.g. Senior Frontend Developer"
-                            className="w-full bg-slate-50 border border-slate-200 text-slate-900 text-sm font-semibold rounded-2xl pl-12 pr-4 py-3.5 focus:outline-none focus:ring-4 focus:ring-emerald-500/10 focus:border-emerald-400 transition-all placeholder:text-slate-400 shadow-sm"
+                            className="w-full bg-slate-50 border border-slate-200 text-slate-900 text-sm font-semibold rounded-2xl pl-12 pr-4 py-3.5 focus:outline-none focus:ring-4 focus:ring-teal-500/10 focus:border-teal-400 transition-all placeholder:text-slate-400 shadow-sm"
                             value={formData.jobTitle}
                             onChange={(e) => setFormData({ ...formData, jobTitle: e.target.value })}
                           />
@@ -602,7 +602,7 @@ export default function ResumeBuilder() {
                           <input
                             type="text"
                             placeholder="Your actual name"
-                            className="w-full bg-slate-50 border border-slate-200 text-slate-900 text-sm font-semibold rounded-2xl px-4 py-3.5 focus:outline-none focus:ring-4 focus:ring-emerald-500/10 focus:border-emerald-400 transition-all placeholder:text-slate-400 shadow-sm"
+                            className="w-full bg-slate-50 border border-slate-200 text-slate-900 text-sm font-semibold rounded-2xl px-4 py-3.5 focus:outline-none focus:ring-4 focus:ring-teal-500/10 focus:border-teal-400 transition-all placeholder:text-slate-400 shadow-sm"
                             value={formData.personalDetails.name}
                             onChange={(e) => setFormData({ ...formData, personalDetails: { ...formData.personalDetails, name: e.target.value } })}
                           />
@@ -614,7 +614,7 @@ export default function ResumeBuilder() {
                           <input
                             type="email"
                             placeholder="you@email.com"
-                            className="w-full bg-slate-50 border border-slate-200 text-slate-900 text-sm font-semibold rounded-2xl px-4 py-3.5 focus:outline-none focus:ring-4 focus:ring-emerald-500/10 focus:border-emerald-400 transition-all placeholder:text-slate-400 shadow-sm"
+                            className="w-full bg-slate-50 border border-slate-200 text-slate-900 text-sm font-semibold rounded-2xl px-4 py-3.5 focus:outline-none focus:ring-4 focus:ring-teal-500/10 focus:border-teal-400 transition-all placeholder:text-slate-400 shadow-sm"
                             value={formData.personalDetails.email}
                             onChange={(e) => setFormData({ ...formData, personalDetails: { ...formData.personalDetails, email: e.target.value } })}
                           />
@@ -629,7 +629,7 @@ export default function ResumeBuilder() {
                           <input
                             type="tel"
                             placeholder="+91 98765 43210"
-                            className="w-full bg-slate-50 border border-slate-200 text-slate-900 text-sm font-semibold rounded-2xl px-4 py-3.5 focus:outline-none focus:ring-4 focus:ring-emerald-500/10 focus:border-emerald-400 transition-all placeholder:text-slate-400 shadow-sm"
+                            className="w-full bg-slate-50 border border-slate-200 text-slate-900 text-sm font-semibold rounded-2xl px-4 py-3.5 focus:outline-none focus:ring-4 focus:ring-teal-500/10 focus:border-teal-400 transition-all placeholder:text-slate-400 shadow-sm"
                             value={formData.personalDetails.phone}
                             onChange={(e) => setFormData({ ...formData, personalDetails: { ...formData.personalDetails, phone: e.target.value } })}
                           />
@@ -641,7 +641,7 @@ export default function ResumeBuilder() {
                           <input
                             type="text"
                             placeholder="City, State"
-                            className="w-full bg-slate-50 border border-slate-200 text-slate-900 text-sm font-semibold rounded-2xl px-4 py-3.5 focus:outline-none focus:ring-4 focus:ring-emerald-500/10 focus:border-emerald-400 transition-all placeholder:text-slate-400 shadow-sm"
+                            className="w-full bg-slate-50 border border-slate-200 text-slate-900 text-sm font-semibold rounded-2xl px-4 py-3.5 focus:outline-none focus:ring-4 focus:ring-teal-500/10 focus:border-teal-400 transition-all placeholder:text-slate-400 shadow-sm"
                             value={formData.personalDetails.location}
                             onChange={(e) => setFormData({ ...formData, personalDetails: { ...formData.personalDetails, location: e.target.value } })}
                           />
@@ -656,7 +656,7 @@ export default function ResumeBuilder() {
                           <input
                             type="url"
                             placeholder="https://linkedin.com/in/..."
-                            className="w-full bg-slate-50 border border-slate-200 text-slate-900 text-sm font-semibold rounded-2xl px-4 py-3.5 focus:outline-none focus:ring-4 focus:ring-emerald-500/10 focus:border-emerald-400 transition-all placeholder:text-slate-400 shadow-sm"
+                            className="w-full bg-slate-50 border border-slate-200 text-slate-900 text-sm font-semibold rounded-2xl px-4 py-3.5 focus:outline-none focus:ring-4 focus:ring-teal-500/10 focus:border-teal-400 transition-all placeholder:text-slate-400 shadow-sm"
                             value={formData.personalDetails.linkedin}
                             onChange={(e) => setFormData({ ...formData, personalDetails: { ...formData.personalDetails, linkedin: e.target.value } })}
                           />
@@ -668,7 +668,7 @@ export default function ResumeBuilder() {
                           <input
                             type="url"
                             placeholder="https://github.com/..."
-                            className="w-full bg-slate-50 border border-slate-200 text-slate-900 text-sm font-semibold rounded-2xl px-4 py-3.5 focus:outline-none focus:ring-4 focus:ring-emerald-500/10 focus:border-emerald-400 transition-all placeholder:text-slate-400 shadow-sm"
+                            className="w-full bg-slate-50 border border-slate-200 text-slate-900 text-sm font-semibold rounded-2xl px-4 py-3.5 focus:outline-none focus:ring-4 focus:ring-teal-500/10 focus:border-teal-400 transition-all placeholder:text-slate-400 shadow-sm"
                             value={formData.personalDetails.github}
                             onChange={(e) => setFormData({ ...formData, personalDetails: { ...formData.personalDetails, github: e.target.value } })}
                           />
@@ -691,7 +691,7 @@ export default function ResumeBuilder() {
                           Education History <span className="text-red-500">*</span>
                         </label>
                         <textarea
-                          className="w-full h-24 bg-slate-50 border border-slate-200 text-slate-900 text-sm font-medium rounded-2xl p-4 focus:outline-none focus:ring-4 focus:ring-emerald-500/10 focus:border-emerald-400 transition-all resize-none placeholder:text-slate-400 shadow-sm leading-relaxed"
+                          className="w-full h-24 bg-slate-50 border border-slate-200 text-slate-900 text-sm font-medium rounded-2xl p-4 focus:outline-none focus:ring-4 focus:ring-teal-500/10 focus:border-teal-400 transition-all resize-none placeholder:text-slate-400 shadow-sm leading-relaxed"
                           placeholder="B.Tech in Computer Science, Rajiv Gandhi Proudyogiki Vishwavidyalaya (2018–2022). CGPA: 8.3/10"
                           value={formData.education}
                           onChange={(e) => setFormData({ ...formData, education: e.target.value })}
@@ -703,7 +703,7 @@ export default function ResumeBuilder() {
                           Key Projects <span className="text-slate-400 font-medium text-xs ml-1">(Optional)</span>
                         </label>
                         <textarea
-                          className="w-full h-32 bg-slate-50 border border-slate-200 text-slate-900 text-sm font-medium rounded-2xl p-4 focus:outline-none focus:ring-4 focus:ring-emerald-500/10 focus:border-emerald-400 transition-all resize-none placeholder:text-slate-400 shadow-sm leading-relaxed"
+                          className="w-full h-32 bg-slate-50 border border-slate-200 text-slate-900 text-sm font-medium rounded-2xl p-4 focus:outline-none focus:ring-4 focus:ring-teal-500/10 focus:border-teal-400 transition-all resize-none placeholder:text-slate-400 shadow-sm leading-relaxed"
                           placeholder="List your key projects here. Include GitHub URLs, live demo links, and the tech stack used... e.g. 'E-Commerce App (React, Node): Built a full stack store...'"
                           value={formData.projects}
                           onChange={(e) => setFormData({ ...formData, projects: e.target.value })}
@@ -726,19 +726,19 @@ export default function ResumeBuilder() {
                           Core Skills <span className="text-red-500">*</span>
                         </label>
                         <div className="relative group">
-                          <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none transition-colors group-focus-within:text-emerald-500">
-                            <Layers size={18} className="text-slate-400 group-focus-within:text-emerald-500 transition-colors" />
+                          <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none transition-colors group-focus-within:text-teal-500">
+                            <Layers size={18} className="text-slate-400 group-focus-within:text-teal-500 transition-colors" />
                           </div>
                           <input
                             type="text"
                             placeholder="React, Node.js, Python, Leadership..."
-                            className="w-full bg-slate-50 border border-slate-200 text-slate-900 text-sm font-semibold rounded-2xl pl-12 pr-4 py-3.5 focus:outline-none focus:ring-4 focus:ring-emerald-500/10 focus:border-emerald-400 transition-all placeholder:text-slate-400 shadow-sm"
+                            className="w-full bg-slate-50 border border-slate-200 text-slate-900 text-sm font-semibold rounded-2xl pl-12 pr-4 py-3.5 focus:outline-none focus:ring-4 focus:ring-teal-500/10 focus:border-teal-400 transition-all placeholder:text-slate-400 shadow-sm"
                             value={formData.skills}
                             onChange={(e) => setFormData({ ...formData, skills: e.target.value })}
                           />
                         </div>
-                        <p className="text-xs font-medium text-emerald-600 mt-2 flex items-center gap-1.5 bg-emerald-50 px-3 py-1.5 rounded-lg inline-flex">
-                          <Zap size={14} className="fill-emerald-600" /> Match these skills with the job description for a higher ATS score.
+                        <p className="text-xs font-medium text-teal-600 mt-2 flex items-center gap-1.5 bg-teal-50 px-3 py-1.5 rounded-lg inline-flex">
+                          <Zap size={14} className="fill-teal-600" /> Match these skills with the job description for a higher ATS score.
                         </p>
                       </div>
 
@@ -747,7 +747,7 @@ export default function ResumeBuilder() {
                           Work Experience <span className="text-slate-400 font-medium text-xs ml-1">(Optional)</span>
                         </label>
                         <textarea
-                          className="w-full h-44 bg-slate-50 border border-slate-200 text-slate-900 text-sm font-medium rounded-2xl p-4 focus:outline-none focus:ring-4 focus:ring-emerald-500/10 focus:border-emerald-400 transition-all resize-none placeholder:text-slate-400 shadow-sm leading-relaxed"
+                          className="w-full h-44 bg-slate-50 border border-slate-200 text-slate-900 text-sm font-medium rounded-2xl p-4 focus:outline-none focus:ring-4 focus:ring-teal-500/10 focus:border-teal-400 transition-all resize-none placeholder:text-slate-400 shadow-sm leading-relaxed"
                           placeholder="Paste your past jobs and achievements here. E.g. Software Engineer at Google (2020-2023) - Built scalable backends... Be as detailed as you like, the AI will format it perfectly."
                           value={formData.experience}
                           onChange={(e) => setFormData({ ...formData, experience: e.target.value })}
@@ -770,7 +770,7 @@ export default function ResumeBuilder() {
                           Professional Summary <span className="text-red-500">*</span>
                         </label>
                         <textarea
-                          className="w-full h-24 bg-slate-50 border border-slate-200 text-slate-900 text-sm font-medium rounded-2xl p-4 focus:outline-none focus:ring-4 focus:ring-emerald-500/10 focus:border-emerald-400 transition-all resize-none placeholder:text-slate-400 shadow-sm leading-relaxed"
+                          className="w-full h-24 bg-slate-50 border border-slate-200 text-slate-900 text-sm font-medium rounded-2xl p-4 focus:outline-none focus:ring-4 focus:ring-teal-500/10 focus:border-teal-400 transition-all resize-none placeholder:text-slate-400 shadow-sm leading-relaxed"
                           placeholder="A brief overview of your career goals, expertise, and what you bring to the table. (e.g. Dedicated Frontend Developer with 4+ years of experience in React...)"
                           value={formData.summary}
                           onChange={(e) => setFormData({ ...formData, summary: e.target.value })}
@@ -782,7 +782,7 @@ export default function ResumeBuilder() {
                           Certifications <span className="text-slate-400 font-medium text-xs ml-1">(Optional)</span>
                         </label>
                         <textarea
-                          className="w-full h-20 bg-slate-50 border border-slate-200 text-slate-900 text-sm font-medium rounded-2xl p-4 focus:outline-none focus:ring-4 focus:ring-emerald-500/10 focus:border-emerald-400 transition-all resize-none placeholder:text-slate-400 shadow-sm leading-relaxed"
+                          className="w-full h-20 bg-slate-50 border border-slate-200 text-slate-900 text-sm font-medium rounded-2xl p-4 focus:outline-none focus:ring-4 focus:ring-teal-500/10 focus:border-teal-400 transition-all resize-none placeholder:text-slate-400 shadow-sm leading-relaxed"
                           placeholder="E.g. AWS Certified Solutions Architect, Complete 2023 Web Dev Bootcamp... (Include verification links if possible)"
                           value={formData.certifications}
                           onChange={(e) => setFormData({ ...formData, certifications: e.target.value })}
@@ -794,7 +794,7 @@ export default function ResumeBuilder() {
                           Key Achievements <span className="text-slate-400 font-medium text-xs ml-1">(Optional)</span>
                         </label>
                         <textarea
-                          className="w-full h-20 bg-slate-50 border border-slate-200 text-slate-900 text-sm font-medium rounded-2xl p-4 focus:outline-none focus:ring-4 focus:ring-emerald-500/10 focus:border-emerald-400 transition-all resize-none placeholder:text-slate-400 shadow-sm leading-relaxed"
+                          className="w-full h-20 bg-slate-50 border border-slate-200 text-slate-900 text-sm font-medium rounded-2xl p-4 focus:outline-none focus:ring-4 focus:ring-teal-500/10 focus:border-teal-400 transition-all resize-none placeholder:text-slate-400 shadow-sm leading-relaxed"
                           placeholder="E.g. Employee of the Month, Won College Hackathon, Published a research paper..."
                           value={formData.achievements}
                           onChange={(e) => setFormData({ ...formData, achievements: e.target.value })}
@@ -835,8 +835,8 @@ export default function ResumeBuilder() {
                     className={`
                       ml-auto px-8 py-3.5 font-bold text-sm rounded-2xl flex items-center justify-center gap-3 transition-all duration-300 shadow-xl 
                       ${loading
-                      ? 'bg-emerald-600 text-white shadow-emerald-600/30 cursor-wait'
-                      : 'bg-emerald-600 hover:bg-emerald-700 text-white shadow-emerald-600/30 hover:shadow-emerald-600/40 active:scale-[0.98]'
+                      ? 'bg-teal-600 text-white shadow-teal-600/30 cursor-wait'
+                      : 'bg-teal-600 hover:bg-teal-700 text-white shadow-teal-600/30 hover:shadow-teal-600/40 active:scale-[0.98]'
                     }
                     `}
                   >
@@ -847,7 +847,7 @@ export default function ResumeBuilder() {
                       </>
                     ) : (
                       <>
-                        <Zap size={18} className="text-emerald-100 fill-emerald-100" />
+                        <Zap size={18} className="text-teal-100 fill-teal-100" />
                         GENERATE PREVIEW
                         <ArrowRight size={18} className="opacity-90 group-hover:translate-x-1 transition-transform" />
                       </>
@@ -863,7 +863,7 @@ export default function ResumeBuilder() {
               <div className="bg-white/80 backdrop-blur-sm rounded-[2rem] p-6 lg:p-8 shadow-xl shadow-slate-200/40 border border-white w-full relative overflow-hidden">
                 <h2 className="text-xl font-extrabold text-slate-900 mb-4 flex items-center gap-3">
                   How it works
-                  <span className="px-3 py-1 rounded-full bg-emerald-50 text-emerald-600 text-xs font-bold uppercase tracking-wider ml-auto border border-emerald-100 shadow-sm">Information</span>
+                  <span className="px-3 py-1 rounded-full bg-teal-50 text-teal-600 text-xs font-bold uppercase tracking-wider ml-auto border border-teal-100 shadow-sm">Information</span>
                 </h2>
 
                 {retryContext && !loading && !downloading && (
@@ -882,8 +882,8 @@ export default function ResumeBuilder() {
                 <div className="flex flex-col justify-start space-y-5 animate-in fade-in duration-500 mt-2">
 
                   <div className="flex gap-4">
-                    <div className="w-10 h-10 rounded-full bg-emerald-100 flex items-center justify-center shrink-0 shadow-sm border border-emerald-200">
-                      <span className="font-bold text-emerald-700">1</span>
+                    <div className="w-10 h-10 rounded-full bg-teal-100 flex items-center justify-center shrink-0 shadow-sm border border-teal-200">
+                      <span className="font-bold text-teal-700">1</span>
                     </div>
                     <div className="pt-1">
                       <h3 className="font-bold text-slate-900 text-sm">Provide Basic Details</h3>
@@ -892,8 +892,8 @@ export default function ResumeBuilder() {
                   </div>
 
                   <div className="flex gap-4">
-                    <div className="w-10 h-10 rounded-full bg-emerald-100 flex items-center justify-center shrink-0 shadow-sm border border-emerald-200">
-                      <span className="font-bold text-emerald-700">2</span>
+                    <div className="w-10 h-10 rounded-full bg-teal-100 flex items-center justify-center shrink-0 shadow-sm border border-teal-200">
+                      <span className="font-bold text-teal-700">2</span>
                     </div>
                     <div className="pt-1">
                       <h3 className="font-bold text-slate-900 text-sm">Review Edit & Preview</h3>
@@ -902,8 +902,8 @@ export default function ResumeBuilder() {
                   </div>
 
                   <div className="flex gap-4">
-                    <div className="w-10 h-10 rounded-full bg-emerald-100 flex items-center justify-center shrink-0 shadow-sm border border-emerald-200">
-                      <span className="font-bold text-emerald-700">3</span>
+                    <div className="w-10 h-10 rounded-full bg-teal-100 flex items-center justify-center shrink-0 shadow-sm border border-teal-200">
+                      <span className="font-bold text-teal-700">3</span>
                     </div>
                     <div className="pt-1">
                       <h3 className="font-bold text-slate-900 text-sm">Download Instantly</h3>
@@ -912,20 +912,20 @@ export default function ResumeBuilder() {
                   </div>
 
                   <div className="mt-4 pt-6 border-t border-slate-100">
-                    <div className="p-4 bg-emerald-50/50 rounded-2xl border border-emerald-200/50 shadow-inner">
-                      <h4 className="font-bold text-emerald-900 mb-2 flex items-center gap-2">
-                        <Zap className="w-4 h-4 text-emerald-600" /> Wait, a Pro Tip!
+                    <div className="p-4 bg-teal-50/50 rounded-2xl border border-teal-200/50 shadow-inner">
+                      <h4 className="font-bold text-teal-900 mb-2 flex items-center gap-2">
+                        <Zap className="w-4 h-4 text-teal-600" /> Wait, a Pro Tip!
                       </h4>
-                      <p className="text-xs text-emerald-800 leading-relaxed font-medium">To get a 100% matched ATS score, explicitly match the <strong>Skills</strong> you insert here directly with the skills specified on the corporate job description!</p>
+                      <p className="text-xs text-teal-800 leading-relaxed font-medium">To get a 100% matched ATS score, explicitly match the <strong>Skills</strong> you insert here directly with the skills specified on the corporate job description!</p>
                     </div>
                   </div>
                 </div>
               </div>
             ) : (
-              <div className={isFullscreen ? "bg-white rounded-[2rem] p-4 sm:p-6 shadow-2xl w-full h-full max-w-6xl flex flex-col relative animate-in zoom-in-95 duration-300 border border-emerald-100" : "bg-white/80 backdrop-blur-sm rounded-[2rem] p-4 sm:p-6 shadow-xl shadow-slate-200/40 border border-white w-full h-[78vh] lg:h-[88vh] max-h-[980px] flex flex-col relative animate-in zoom-in-95 duration-500"}>
+              <div className={isFullscreen ? "bg-white rounded-[2rem] p-4 sm:p-6 shadow-2xl w-full h-full max-w-6xl flex flex-col relative animate-in zoom-in-95 duration-300 border border-teal-100" : "bg-white/80 backdrop-blur-sm rounded-[2rem] p-4 sm:p-6 shadow-xl shadow-slate-200/40 border border-white w-full h-[78vh] lg:h-[88vh] max-h-[980px] flex flex-col relative animate-in zoom-in-95 duration-500"}>
                 <div className="flex justify-between items-center mb-4 pb-4 border-b border-slate-100">
                   <h2 className="text-xl font-extrabold text-slate-900 flex items-center gap-2">
-                    <FileSearch className="text-emerald-500 w-5 h-5" /> Preview & Edit
+                    <FileSearch className="text-teal-500 w-5 h-5" /> Preview & Edit
                   </h2>
                   <div className="flex items-center gap-2 sm:gap-3">
                     <div className="hidden sm:flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-slate-100 text-slate-600 text-xs font-bold border border-slate-200">
@@ -1025,7 +1025,7 @@ export default function ResumeBuilder() {
                           id="resume-preview-content"
                           ref={previewRef}
                           srcDoc={previewHtml}
-                          className={`bg-white transition-all max-w-none ${isEditing ? 'outline-none ring-4 ring-emerald-500/40 shadow-2xl' : 'shadow-xl'}`}
+                          className={`bg-white transition-all max-w-none ${isEditing ? 'outline-none ring-4 ring-teal-500/40 shadow-2xl' : 'shadow-xl'}`}
                           style={{
                             width: '210mm',
                             minHeight: '297mm',
@@ -1087,7 +1087,7 @@ export default function ResumeBuilder() {
                     w-full font-black text-sm uppercase tracking-wider rounded-2xl py-4 flex items-center justify-center gap-3 transition-all duration-300 shadow-xl
                     ${downloading
                       ? 'bg-slate-400 text-white cursor-wait'
-                      : 'bg-emerald-600 hover:bg-emerald-700 text-white shadow-emerald-600/20 hover:shadow-emerald-600/40 hover:-translate-y-0.5'}
+                      : 'bg-teal-600 hover:bg-teal-700 text-white shadow-teal-600/20 hover:shadow-teal-600/40 hover:-translate-y-0.5'}
                   `}
                 >
                   {downloading ? (
@@ -1133,7 +1133,7 @@ export default function ResumeBuilder() {
                   Daily Limit Reached
                 </h3>
                 <p className="text-slate-500 text-sm font-medium leading-relaxed max-w-sm mx-auto">
-                  Curixo AI provides high-quality AI processing completely <span className="font-bold text-orange-600">for free</span>. To keep this sustainable for everyone without charging subscriptions, we use a fair-use daily limit.
+                  ResumeMate provides high-quality AI processing completely <span className="font-bold text-orange-600">for free</span>. To keep this sustainable for everyone without charging subscriptions, we use a fair-use daily limit.
                 </p>
 
                 {/* Live Countdown */}
@@ -1177,7 +1177,7 @@ export default function ResumeBuilder() {
               className="bg-white rounded-[2rem] p-6 sm:p-8 w-full max-w-md shadow-2xl border border-white"
             >
               <h3 className="text-xl font-bold text-slate-900 mb-6 flex items-center gap-2">
-                <FileSignature className="text-emerald-500 w-5 h-5" /> Edit Hyperlink
+                <FileSignature className="text-teal-500 w-5 h-5" /> Edit Hyperlink
               </h3>
               
               <div className="mb-5">
@@ -1185,7 +1185,7 @@ export default function ResumeBuilder() {
                 <input 
                   type="text"
                   autoFocus
-                  className="w-full bg-slate-50 border border-slate-200 text-slate-900 text-sm font-semibold rounded-2xl px-4 py-3 focus:outline-none focus:ring-4 focus:ring-emerald-500/10 focus:border-emerald-400 transition-all placeholder:text-slate-400"
+                  className="w-full bg-slate-50 border border-slate-200 text-slate-900 text-sm font-semibold rounded-2xl px-4 py-3 focus:outline-none focus:ring-4 focus:ring-teal-500/10 focus:border-teal-400 transition-all placeholder:text-slate-400"
                   value={linkEditData.text} 
                   onChange={(e) => setLinkEditData({ ...linkEditData, text: e.target.value })} 
                 />
@@ -1195,7 +1195,7 @@ export default function ResumeBuilder() {
                 <label className="block text-sm font-bold text-slate-700 mb-2">Destination URL</label>
                 <input 
                   type="url"
-                  className="w-full bg-slate-50 border border-slate-200 text-slate-900 text-sm font-semibold rounded-2xl px-4 py-3 focus:outline-none focus:ring-4 focus:ring-emerald-500/10 focus:border-emerald-400 transition-all placeholder:text-slate-400"
+                  className="w-full bg-slate-50 border border-slate-200 text-slate-900 text-sm font-semibold rounded-2xl px-4 py-3 focus:outline-none focus:ring-4 focus:ring-teal-500/10 focus:border-teal-400 transition-all placeholder:text-slate-400"
                   value={linkEditData.url} 
                   onChange={(e) => setLinkEditData({ ...linkEditData, url: e.target.value })} 
                 />
@@ -1228,7 +1228,7 @@ export default function ResumeBuilder() {
                     }
                     setLinkEditorOpen(false);
                   }} 
-                  className="px-6 py-2.5 font-bold text-sm bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl shadow-lg shadow-emerald-500/30 transition-all hover:-translate-y-0.5"
+                  className="px-6 py-2.5 font-bold text-sm bg-teal-600 hover:bg-teal-700 text-white rounded-xl shadow-lg shadow-teal-500/30 transition-all hover:-translate-y-0.5"
                 >
                   Save Link
                 </button>

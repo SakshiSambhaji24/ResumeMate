@@ -12,8 +12,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg'],
       manifest: {
-        name: 'Curixo AI',
-        short_name: 'Curixo AI',
+        name: 'ResumeMate',
+        short_name: 'ResumeMate',
         description: 'AI-Powered Career Platform for Resumes, ATS Scans & Interview Prep',
         start_url: '/dashboard',
         scope: '/',

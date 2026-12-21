@@ -158,7 +158,7 @@ export default function InterviewPrep() {
   };
 
   return (
-    <div className="min-h-screen bg-[#FAFAFC] text-zinc-900 font-sans selection:bg-blue-200 selection:text-blue-900 flex flex-col overflow-x-hidden">
+    <div className="min-h-screen bg-[#F8FAFC] text-zinc-900 font-sans selection:bg-teal-200 selection:text-teal-900 flex flex-col overflow-x-hidden">
       <SEO title="AI Interview Preparation" description="Generate tailored interview questions, strategies, and personalized talking points modeled after your exact background and target role." path="/interview-prep" />
       <Navbar />
 
@@ -171,13 +171,13 @@ export default function InterviewPrep() {
             exit={{ opacity: 0 }}
             className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-white/70 backdrop-blur-md"
           >
-            <div className="bg-white px-8 py-10 rounded-[2rem] shadow-2xl border border-blue-100 flex flex-col items-center max-w-sm w-full relative overflow-hidden">
-               <div className="absolute inset-0 bg-gradient-to-tr from-blue-50 to-cyan-50 opacity-50" />
+            <div className="bg-white px-8 py-10 rounded-[2rem] shadow-2xl border border-teal-100 flex flex-col items-center max-w-sm w-full relative overflow-hidden">
+               <div className="absolute inset-0 bg-gradient-to-tr from-teal-50 to-cyan-50 opacity-50" />
                <div className="relative z-10 flex flex-col items-center">
                  <div className="w-20 h-20 mb-6 relative">
-                   <div className="absolute inset-0 border-4 border-blue-100 rounded-full" />
-                   <div className="absolute inset-0 border-4 border-blue-500 rounded-full border-t-transparent animate-spin" />
-                   <div className="absolute inset-0 flex items-center justify-center text-blue-600">
+                   <div className="absolute inset-0 border-4 border-teal-100 rounded-full" />
+                   <div className="absolute inset-0 border-4 border-teal-500 rounded-full border-t-transparent animate-spin" />
+                   <div className="absolute inset-0 flex items-center justify-center text-teal-600">
                      <BrainCircuit className="w-8 h-8 animate-pulse" />
                    </div>
                  </div>
@@ -194,7 +194,7 @@ export default function InterviewPrep() {
                        animate={{ opacity: 1, y: 0 }}
                        exit={{ opacity: 0, y: -10 }}
                        transition={{ duration: 0.3 }}
-                       className="text-sm font-semibold text-blue-700 text-center"
+                       className="text-sm font-semibold text-teal-700 text-center"
                      >
                        {loadingMessage}
                      </motion.p>
@@ -202,7 +202,7 @@ export default function InterviewPrep() {
                  </div>
 
                  <div className="mt-6 flex items-center justify-center">
-                   <span className="px-3 py-1 bg-blue-50 rounded-full text-[10px] font-bold text-blue-500 uppercase tracking-widest border border-blue-100/50 shadow-sm">
+                   <span className="px-3 py-1 bg-teal-50 rounded-full text-[10px] font-bold text-teal-500 uppercase tracking-widest border border-teal-100/50 shadow-sm">
                      This usually takes 1–2 minutes.
                    </span>
                  </div>
@@ -225,15 +225,15 @@ export default function InterviewPrep() {
       />
       
       {/* Soft Glowing Orbs */}
-      <div className="fixed top-[-10%] left-[-10%] w-[500px] h-[500px] bg-blue-400/20 rounded-full blur-[100px] pointer-events-none z-0" />
-      <div className="fixed bottom-[-10%] right-[-5%] w-[600px] h-[600px] bg-emerald-400/10 rounded-full blur-[120px] pointer-events-none z-0" />
+      <div className="fixed top-[-10%] left-[-10%] w-[500px] h-[500px] bg-teal-400/20 rounded-full blur-[100px] pointer-events-none z-0" />
+      <div className="fixed bottom-[-10%] right-[-5%] w-[600px] h-[600px] bg-teal-400/10 rounded-full blur-[120px] pointer-events-none z-0" />
 
       <main className={`relative max-w-6xl w-full mx-auto px-4 sm:px-6 pt-28 lg:pt-32 pb-16 flex-grow ${isFullscreen ? 'z-[200]' : 'z-10'}`}>
         <div className="mb-8 text-center md:text-left">
           <h1 className="text-3xl md:text-4xl font-extrabold tracking-tight text-slate-900 flex flex-col md:flex-row items-center md:items-baseline gap-2 md:gap-3">
-            <BrainCircuit className="hidden md:block text-blue-600 w-10 h-10 translate-y-1" strokeWidth={3} />
+            <BrainCircuit className="hidden md:block text-teal-600 w-10 h-10 translate-y-1" strokeWidth={3} />
             <span>AI</span>
-            <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-cyan-600">Interview Preparation</span>
+            <span className="bg-clip-text text-transparent bg-gradient-to-r from-teal-600 to-cyan-600">Interview Preparation</span>
           </h1>
           <p className="mt-4 text-slate-600 text-base md:text-lg max-w-2xl mx-auto md:mx-0 font-medium leading-relaxed">
             Generate tailored interview questions, strategies, and personalized talking points modeled after your exact background and target role.
@@ -246,15 +246,15 @@ export default function InterviewPrep() {
                
                <div>
                   <label className="flex items-center gap-3 font-bold text-slate-800 mb-3 text-base">
-                    <span className="flex items-center justify-center w-8 h-8 rounded-xl bg-blue-100 text-blue-700 text-sm font-extrabold shadow-sm">1</span>
+                    <span className="flex items-center justify-center w-8 h-8 rounded-xl bg-teal-100 text-teal-700 text-sm font-extrabold shadow-sm">1</span>
                     Upload Resume (PDF)
                   </label>
                   <div 
                   className={`
                     relative w-full rounded-2xl border-2 border-dashed transition-all duration-300 ease-out
                     flex flex-col items-center justify-center p-6 cursor-pointer overflow-hidden group
-                    ${isDragging ? 'border-blue-500 bg-blue-50 scale-[1.02] shadow-inner' : 'border-slate-200 bg-slate-50/50 hover:bg-slate-50 hover:border-blue-300'}
-                    ${fileName ? 'bg-emerald-50/50 border-emerald-200 hover:border-emerald-300' : ''}
+                    ${isDragging ? 'border-teal-500 bg-teal-50 scale-[1.02] shadow-inner' : 'border-slate-200 bg-slate-50/50 hover:bg-slate-50 hover:border-teal-300'}
+                    ${fileName ? 'bg-teal-50/50 border-teal-200 hover:border-teal-300' : ''}
                   `}
                   onClick={() => fileInputRef.current?.click()}
                   onDragOver={handleDragOver}
@@ -263,17 +263,17 @@ export default function InterviewPrep() {
                 >
                   <input type="file" className="hidden" ref={fileInputRef} accept=".pdf" onChange={handleFileChange} />
                   {fileName ? (
-                    <div className="flex flex-col items-center text-emerald-600 z-0 text-center">
-                      <div className="w-12 h-12 bg-emerald-100 rounded-full flex items-center justify-center mb-2 shadow-sm group-hover:scale-110 transition-transform">
+                    <div className="flex flex-col items-center text-teal-600 z-0 text-center">
+                      <div className="w-12 h-12 bg-teal-100 rounded-full flex items-center justify-center mb-2 shadow-sm group-hover:scale-110 transition-transform">
                         <CheckCircle2 size={24} strokeWidth={2.5} />
                       </div>
-                      <span className="font-extrabold text-base text-emerald-700">{fileName}</span>
-                      <span className="text-emerald-500 text-xs font-semibold mt-1">Ready to analyze • Click to replace</span>
+                      <span className="font-extrabold text-base text-teal-700">{fileName}</span>
+                      <span className="text-teal-500 text-xs font-semibold mt-1">Ready to analyze • Click to replace</span>
                     </div>
                   ) : (
                     <div className="flex flex-col items-center text-slate-500 z-0 text-center">
                       <div className="w-12 h-12 bg-white shadow-sm rounded-full flex items-center justify-center mb-2 border border-slate-100 group-hover:scale-110 transition-all">
-                        <UploadCloud size={24} className="text-blue-500" strokeWidth={2.5} />
+                        <UploadCloud size={24} className="text-teal-500" strokeWidth={2.5} />
                       </div>
                       <span className="font-extrabold text-slate-700 text-base">Click to browse or drag & drop</span>
                       <span className="text-slate-400 text-xs font-semibold mt-1">PDF max 3MB required</span>
@@ -316,8 +316,8 @@ export default function InterviewPrep() {
                     ${!fileName 
                       ? 'bg-slate-100 text-slate-400 cursor-not-allowed border border-slate-200 shadow-none' 
                       : loading
-                        ? 'bg-blue-600 text-white shadow-blue-600/30 cursor-wait'
-                        : 'bg-slate-900 hover:bg-blue-600 text-white shadow-slate-900/20 hover:shadow-blue-600/30 active:scale-[0.98]'
+                        ? 'bg-teal-600 text-white shadow-teal-600/30 cursor-wait'
+                        : 'bg-slate-900 hover:bg-teal-600 text-white shadow-slate-900/20 hover:shadow-teal-600/30 active:scale-[0.98]'
                     }
                   `}
                 >
@@ -328,7 +328,7 @@ export default function InterviewPrep() {
                     </>
                   ) : (
                     <>
-                      <Sparkles size={22} className={fileName ? "text-blue-300" : "text-white"} />
+                      <Sparkles size={22} className={fileName ? "text-teal-300" : "text-white"} />
                       GENERATE PREP PLAN
                       <ChevronRight size={22} className={`transition-transform ${fileName ? 'opacity-70 group-hover:translate-x-1' : 'opacity-40'}`} />
                     </>
@@ -338,19 +338,19 @@ export default function InterviewPrep() {
             </div>
 
             <div className={report && isFullscreen ? "fixed inset-0 z-[150] bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-2 sm:p-6 md:p-10 animate-in fade-in" : "lg:col-span-5 flex flex-col lg:sticky lg:top-28 w-full pb-8"}>
-              <div className={report && isFullscreen ? "bg-white rounded-[2rem] p-4 sm:p-6 lg:p-8 shadow-2xl w-full h-full max-w-7xl flex flex-col relative animate-in zoom-in-95 duration-300 border border-blue-100" : "bg-white/80 backdrop-blur-sm rounded-[2rem] p-6 lg:p-8 shadow-xl shadow-slate-200/40 border border-white h-full flex flex-col min-h-[380px] max-h-[90vh] relative overflow-hidden"}>
+              <div className={report && isFullscreen ? "bg-white rounded-[2rem] p-4 sm:p-6 lg:p-8 shadow-2xl w-full h-full max-w-7xl flex flex-col relative animate-in zoom-in-95 duration-300 border border-teal-100" : "bg-white/80 backdrop-blur-sm rounded-[2rem] p-6 lg:p-8 shadow-xl shadow-slate-200/40 border border-white h-full flex flex-col min-h-[380px] max-h-[90vh] relative overflow-hidden"}>
                  <h2 className="text-xl font-extrabold text-slate-900 mb-5 flex items-center gap-3 shrink-0">
                    Interview Report
                    {report ? (
                      <button
                        onClick={() => setIsFullscreen(!isFullscreen)}
-                       className="ml-auto flex items-center gap-2 px-3 py-1.5 rounded-full bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs font-bold uppercase tracking-wider border border-blue-200 shadow-sm transition-colors"
+                       className="ml-auto flex items-center gap-2 px-3 py-1.5 rounded-full bg-teal-50 hover:bg-teal-100 text-teal-700 text-xs font-bold uppercase tracking-wider border border-teal-200 shadow-sm transition-colors"
                      >
                        {isFullscreen ? <Minimize2 size={14} /> : <Maximize2 size={14} />} 
                        {isFullscreen ? 'Exit Full Screen' : 'Full Screen'}
                      </button>
                    ) : (
-                     <span className="px-3 py-1.5 rounded-full bg-blue-50 text-blue-600 text-xs font-bold uppercase tracking-wider ml-auto border border-blue-100 shadow-sm">AI Generated</span>
+                     <span className="px-3 py-1.5 rounded-full bg-teal-50 text-teal-600 text-xs font-bold uppercase tracking-wider ml-auto border border-teal-100 shadow-sm">AI Generated</span>
                    )}
                  </h2>
 
@@ -368,11 +368,11 @@ export default function InterviewPrep() {
                 )}
 
                 {!report && !loading && (
-                   <div className="flex-1 border-2 border-dashed border-slate-200/80 rounded-3xl flex flex-col items-center justify-center p-8 text-center bg-slate-50/50 relative overflow-hidden group hover:border-blue-200 transition-colors">
+                   <div className="flex-1 border-2 border-dashed border-slate-200/80 rounded-3xl flex flex-col items-center justify-center p-8 text-center bg-slate-50/50 relative overflow-hidden group hover:border-teal-200 transition-colors">
                      <div className="flex flex-col items-center justify-center">
                        <div className="relative w-20 h-20 flex items-center justify-center mb-5">
-                         <div className="absolute inset-0 bg-blue-50 rounded-full group-hover:scale-110 transition-transform duration-500"></div>
-                         <div className="absolute inset-6 bg-blue-600 rounded-full shadow-xl shadow-blue-600/30 flex items-center justify-center text-white transform group-hover:scale-110 transition-transform duration-500 delay-150">
+                         <div className="absolute inset-0 bg-teal-50 rounded-full group-hover:scale-110 transition-transform duration-500"></div>
+                         <div className="absolute inset-6 bg-teal-600 rounded-full shadow-xl shadow-teal-600/30 flex items-center justify-center text-white transform group-hover:scale-110 transition-transform duration-500 delay-150">
                            <BrainCircuit size={24} strokeWidth={2.5} />
                          </div>
                        </div>
@@ -387,15 +387,15 @@ export default function InterviewPrep() {
                    <div className="flex-1 border-2 border-dashed border-slate-200/80 rounded-3xl flex flex-col items-center justify-center p-6 text-center bg-slate-50/50 relative overflow-hidden">
                      <div className="flex flex-col items-center justify-center mt-2">
                        <div className="relative w-20 h-20 mb-4">
-                         <div className="absolute inset-0 bg-blue-100 rounded-xl rotate-3 animate-pulse"></div>
+                         <div className="absolute inset-0 bg-teal-100 rounded-xl rotate-3 animate-pulse"></div>
                          <div className="absolute inset-0 bg-white rounded-xl -rotate-3 border border-slate-100 shadow-lg flex items-center justify-center overflow-hidden">
-                            <div className="absolute top-0 left-0 w-full h-1 bg-blue-500 shadow-[0_0_15px_rgba(59,130,246,0.8)] animate-[scan_2s_ease-in-out_infinite]" />
-                            <FileSearch size={32} className="text-blue-400" />
+                            <div className="absolute top-0 left-0 w-full h-1 bg-teal-500 shadow-[0_0_15px_rgba(59,130,246,0.8)] animate-[scan_2s_ease-in-out_infinite]" />
+                            <FileSearch size={32} className="text-teal-400" />
                          </div>
                        </div>
                        <h3 className="text-slate-900 font-extrabold text-lg mb-2 animate-pulse">Processing context...</h3>
                        <p className="text-slate-600 text-xs font-medium leading-relaxed max-w-[220px]">
-                         Curixo AI is reading your resume and generating hyper-relevant questions.
+                         ResumeMate is reading your resume and generating hyper-relevant questions.
                        </p>
                      </div>
                    </div>
@@ -441,7 +441,7 @@ export default function InterviewPrep() {
                   Daily Limit Reached
                 </h3>
                 <p className="text-slate-500 text-sm font-medium leading-relaxed max-w-sm mx-auto">
-                  Curixo AI provides high-quality AI processing completely <span className="font-bold text-orange-600">for free</span>. To keep this sustainable for everyone without charging subscriptions, we use a fair-use daily limit.
+                  ResumeMate provides high-quality AI processing completely <span className="font-bold text-orange-600">for free</span>. To keep this sustainable for everyone without charging subscriptions, we use a fair-use daily limit.
                 </p>
                 <div className="mt-5 p-4 bg-orange-50 border border-orange-100 rounded-2xl shadow-inner">
                   <p className="text-orange-700 text-xs font-semibold uppercase tracking-widest mb-2">Your limit resets in</p>

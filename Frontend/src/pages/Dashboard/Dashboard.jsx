@@ -74,13 +74,13 @@ export default function Dashboard() {
   };
 
   return (
-    <div className="min-h-screen bg-[#FAFAFC] text-slate-900 font-sans relative overflow-hidden selection:bg-violet-200 selection:text-violet-900 pb-20 flex flex-col">
+    <div className="min-h-screen bg-[#F8FAFC] text-slate-900 font-sans relative overflow-hidden selection:bg-[#CCFBF1] selection:text-[#0F766E] pb-20 flex flex-col">
       <Navbar />
 
       {/* Global Background Elements from Reference */}
       <div className="absolute inset-0 pointer-events-none z-0" style={bgStyle}></div>
-      <div className="absolute top-[-10%] left-[-10%] w-[50%] h-[50%] bg-violet-200/50 rounded-full blur-[120px] pointer-events-none z-0"></div>
-      <div className="absolute bottom-[-10%] right-[-10%] w-[50%] h-[50%] bg-blue-200/50 rounded-full blur-[120px] pointer-events-none z-0"></div>
+      <div className="absolute top-[-10%] left-[-10%] w-[50%] h-[50%] bg-[#CCFBF1]/60 rounded-full blur-[120px] pointer-events-none z-0"></div>
+      <div className="absolute bottom-[-10%] right-[-10%] w-[50%] h-[50%] bg-[#CCFBF1]/40 rounded-full blur-[120px] pointer-events-none z-0"></div>
 
       <main className="relative z-10 flex-grow max-w-6xl mx-auto w-full px-4 sm:px-6 pt-28 md:pt-36 pb-20">
         <motion.div
@@ -94,7 +94,7 @@ export default function Dashboard() {
           <div className="w-full pl-2 mb-4 flex flex-col md:flex-row md:items-start justify-between gap-6">
             <div>
               <h1 className="text-3xl md:text-4xl font-black text-slate-900 tracking-tight mb-3">
-                Welcome back, <span className="bg-clip-text text-transparent bg-gradient-to-r from-violet-600 to-indigo-600">{user?.name || "User"}</span> 👋
+                Welcome back, <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#0F172A] to-[#0D9488]">{user?.name || "User"}</span> 👋
               </h1>
               <p className="text-slate-600 text-base md:text-lg leading-relaxed max-w-xl">
                 Your AI career assistants are ready. Optimize your profile and land that dream role today.
@@ -131,36 +131,36 @@ export default function Dashboard() {
           {/* AI Tools Grid */}
           <div className="mt-4">
             <h2 className="text-2xl font-extrabold flex items-center gap-3 text-slate-900 mb-7 pl-2">
-              <Sparkles className="w-6 h-6 text-violet-500" /> Available Tools
+              <Sparkles className="w-6 h-6 text-[#0D9488]" /> Available Tools
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
               <Link to="/ats-check" className="block group h-full">
                 <div className="bg-white rounded-[32px] p-8 md:p-10 shadow-[0_8px_40px_rgba(0,0,0,0.03)] border border-slate-100/50 group-hover:shadow-[0_16px_48px_rgba(139,92,246,0.12)] transition-all duration-300 flex flex-col h-full group-hover:-translate-y-1.5">
-                  <div className="w-14 h-14 rounded-2xl border border-violet-100 flex items-center justify-center mb-6 bg-gradient-to-br from-violet-50 to-violet-100/50 shadow-sm group-hover:scale-110 transition-transform">
-                    <Target className="w-7 h-7 text-[#7C3AED]" strokeWidth={2.5} />
+                  <div className="w-14 h-14 rounded-2xl border border-[#CCFBF1] flex items-center justify-center mb-6 bg-gradient-to-br from-[#CCFBF1] to-[#CCFBF1]/50 shadow-sm group-hover:scale-110 transition-transform">
+                    <Target className="w-7 h-7 text-[#0D9488]" strokeWidth={2.5} />
                   </div>
-                  <h3 className="text-xl font-black text-slate-900 mb-2 tracking-tight group-hover:text-violet-700 transition-colors">ATS Scanner</h3>
-                  <p className="text-sm text-slate-600 leading-relaxed font-medium">Upload your resume and instantly check it against ATS algorithms for compatibility.</p>
+                  <h3 className="text-xl font-black text-slate-900 mb-2 tracking-tight group-hover:text-[#0F766E] transition-colors">Resume Match Analysis</h3>
+                  <p className="text-sm text-slate-600 leading-relaxed font-medium">Compare your resume with a job description, review your match score, and identify skills or keywords to strengthen.</p>
                 </div>
               </Link>
 
               <Link to="/interview-prep" className="block group h-full">
                 <div className="bg-white rounded-[32px] p-8 md:p-10 shadow-[0_8px_40px_rgba(0,0,0,0.03)] border border-slate-100/50 group-hover:shadow-[0_16px_48px_rgba(59,130,246,0.12)] transition-all duration-300 flex flex-col h-full group-hover:-translate-y-1.5">
-                  <div className="w-14 h-14 rounded-2xl border border-blue-100 flex items-center justify-center mb-6 bg-gradient-to-br from-blue-50 to-blue-100/50 shadow-sm group-hover:scale-110 transition-transform">
+                  <div className="w-14 h-14 rounded-2xl border border-[#CCFBF1] flex items-center justify-center mb-6 bg-gradient-to-br from-blue-50 to-blue-100/50 shadow-sm group-hover:scale-110 transition-transform">
                     <BrainCircuit className="w-7 h-7 text-[#2563EB]" strokeWidth={2.5} />
                   </div>
-                  <h3 className="text-xl font-black text-slate-900 mb-2 tracking-tight group-hover:text-blue-600 transition-colors">Interview Preparation</h3>
-                  <p className="text-sm text-slate-600 leading-relaxed font-medium">Generate tailored interview questions and strategies based on your resume and target role.</p>
+                  <h3 className="text-xl font-black text-slate-900 mb-2 tracking-tight group-hover:text-[#0D9488] transition-colors">Interview Practice</h3>
+                  <p className="text-sm text-slate-600 leading-relaxed font-medium">Prepare with role-specific questions and practical guidance informed by your experience and target position.</p>
                 </div>
               </Link>
 
               <Link to="/resume-builder" className="block group h-full">
                 <div className="bg-white rounded-[32px] p-8 md:p-10 shadow-[0_8px_40px_rgba(0,0,0,0.03)] border border-slate-100/50 group-hover:shadow-[0_16px_48px_rgba(16,185,129,0.12)] transition-all duration-300 flex flex-col h-full group-hover:-translate-y-1.5">
-                  <div className="w-14 h-14 rounded-2xl border border-emerald-100 flex items-center justify-center mb-6 bg-gradient-to-br from-emerald-50 to-emerald-100/50 shadow-sm group-hover:scale-110 transition-transform">
-                    <FileText className="w-7 h-7 text-[#059669]" strokeWidth={2.5} />
+                  <div className="w-14 h-14 rounded-2xl border border-[#CCFBF1] flex items-center justify-center mb-6 bg-gradient-to-br from-emerald-50 to-emerald-100/50 shadow-sm group-hover:scale-110 transition-transform">
+                    <FileText className="w-7 h-7 text-[#0D9488]" strokeWidth={2.5} />
                   </div>
-                  <h3 className="text-xl font-black text-slate-900 mb-2 tracking-tight group-hover:text-emerald-600 transition-colors">Resume Builder</h3>
-                  <p className="text-sm text-slate-600 leading-relaxed font-medium">Create a professional, ATS-friendly resume from scratch with AI-powered formatting.</p>
+                  <h3 className="text-xl font-black text-slate-900 mb-2 tracking-tight group-hover:text-[#0D9488] transition-colors">Professional Resume Builder</h3>
+                  <p className="text-sm text-slate-600 leading-relaxed font-medium">Build a polished, ATS-friendly resume with structured sections and a clean, consistent layout.</p>
                 </div>
               </Link>
             </div>
@@ -174,7 +174,7 @@ export default function Dashboard() {
               <div className="flex items-center justify-between mb-6 pl-2">
                 <h3 className="text-xl font-extrabold text-slate-900">Recent Activity</h3>
                 {totalActivities > 3 && (
-                  <button onClick={() => setShowHistoryModal(true)} className="text-sm font-bold text-violet-600 hover:text-violet-700 flex items-center gap-1 group transition-colors">
+                  <button onClick={() => setShowHistoryModal(true)} className="text-sm font-bold text-[#0D9488] hover:text-[#0F766E] flex items-center gap-1 group transition-colors">
                     View All History <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                   </button>
                 )}
@@ -183,15 +183,15 @@ export default function Dashboard() {
               <div className="bg-white rounded-[32px] p-2 shadow-[0_8px_30px_rgb(0,0,0,0.02)] border border-slate-100/80 flex-grow">
                 {loading && activities.length === 0 ? (
                   <div className="flex justify-center p-12">
-                    <Loader2 className="w-8 h-8 text-violet-500 animate-spin" />
+                    <Loader2 className="w-8 h-8 text-[#0D9488] animate-spin" />
                   </div>
                 ) : activities.length > 0 ? (
                   <div>
                     {activities.slice(0, 3).map((activity, index) => (
                       <div key={activity._id} className={`p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-slate-50/80 transition-colors rounded-[24px] ${index !== Math.min(activities.length, 3) - 1 ? 'border-b border-slate-50' : ''}`}>
                         <div className="flex items-center gap-5">
-                          <div className={`w-12 h-12 rounded-[16px] flex items-center justify-center shrink-0 shadow-inner ${activity.type === 'interview' ? 'bg-blue-50 border border-blue-100/50' : 'bg-violet-50 border border-violet-100/50'}`}>
-                            {activity.type === 'interview' ? <BrainCircuit className="w-5 h-5 text-blue-600" /> : <Target className="w-5 h-5 text-violet-600" />}
+                          <div className={`w-12 h-12 rounded-[16px] flex items-center justify-center shrink-0 shadow-inner ${activity.type === 'interview' ? 'bg-[#CCFBF1]/50 border border-[#CCFBF1]/50' : 'bg-[#CCFBF1]/50 border border-[#CCFBF1]/50'}`}>
+                            {activity.type === 'interview' ? <BrainCircuit className="w-5 h-5 text-[#0D9488]" /> : <Target className="w-5 h-5 text-[#0D9488]" />}
                           </div>
                           <div>
                             <h4 className="font-extrabold text-slate-900 text-[15px]">
@@ -211,11 +211,11 @@ export default function Dashboard() {
                           </div>
                         </div>
                         {activity.type === 'interview' ? (
-                          <Link to={`/interview-report/${activity._id}`} className="bg-white border border-slate-200 hover:border-violet-200 hover:text-violet-700 text-slate-600 px-6 py-3 rounded-xl text-sm font-bold transition-all shadow-sm text-center w-full sm:w-auto">
+                          <Link to={`/interview-report/${activity._id}`} className="bg-white border border-slate-200 hover:border-[#0D9488]/30 hover:text-[#0F766E] text-slate-600 px-6 py-3 rounded-xl text-sm font-bold transition-all shadow-sm text-center w-full sm:w-auto">
                             View Report
                           </Link>
                         ) : (
-                          <Link to={`/ats-report/${activity._id}`} className="bg-slate-50 border border-slate-200 hover:border-violet-200 hover:bg-white hover:text-violet-700 text-slate-700 px-6 py-3 rounded-xl text-sm font-bold transition-all shadow-sm text-center w-full sm:w-auto">
+                          <Link to={`/ats-report/${activity._id}`} className="bg-slate-50 border border-slate-200 hover:border-[#0D9488]/30 hover:bg-white hover:text-[#0F766E] text-slate-700 px-6 py-3 rounded-xl text-sm font-bold transition-all shadow-sm text-center w-full sm:w-auto">
                             View Scan
                           </Link>
                         )}
@@ -230,7 +230,7 @@ export default function Dashboard() {
                     <h3 className="text-lg font-bold text-slate-900 mb-1">No Activity Yet</h3>
                     <p className="text-slate-500 text-sm font-medium max-w-sm">When you run ATS scans or prepare for interviews, your history will appear here.</p>
 
-                    <Link to="/interview-prep" className="mt-6 px-6 py-2.5 bg-violet-600 hover:bg-violet-700 text-white font-bold text-sm rounded-xl transition-colors shadow-[0_4px_12px_rgba(139,92,246,0.3)]">
+                    <Link to="/interview-prep" className="mt-6 px-6 py-2.5 bg-[#0D9488] hover:bg-[#0F766E] text-white font-bold text-sm rounded-xl transition-colors shadow-[0_4px_12px_rgba(13,148,136,0.2)]">
                       Start First Prep
                     </Link>
                   </div>
@@ -243,8 +243,8 @@ export default function Dashboard() {
               <div className="flex flex-col mb-8 lg:mt-2 gap-2">
                 <div className="flex items-center justify-between">
                   <h3 className="text-xl font-extrabold text-slate-900 tracking-tight">Daily Allowance</h3>
-                  <div className="p-2.5 bg-violet-50 rounded-xl">
-                    <Clock className="w-4 h-4 text-violet-500" />
+                  <div className="p-2.5 bg-[#CCFBF1]/50 rounded-xl">
+                    <Clock className="w-4 h-4 text-[#0D9488]" />
                   </div>
                 </div>
                 <p className="text-sm font-medium text-slate-600">Limits renew at 12:00 AM Midnight IST.</p>
@@ -254,30 +254,30 @@ export default function Dashboard() {
                 <div className="space-y-2.5">
                   <div className="flex justify-between text-sm font-bold">
                     <span className="text-slate-800">ATS Scans</span>
-                    <span className="text-violet-600 font-extrabold">{(limits.ats_check || 3) - (usages.ats_check || 0)}/{limits.ats_check || 3}</span>
+                    <span className="text-[#0D9488] font-extrabold">{(limits.ats_check || 3) - (usages.ats_check || 0)}/{limits.ats_check || 3}</span>
                   </div>
                   <div className="h-2.5 w-full bg-slate-100 rounded-full overflow-hidden">
-                    <div className="h-full bg-violet-500 rounded-full transition-all duration-1000" style={{ width: `${(((limits.ats_check || 3) - (usages.ats_check || 0)) / (limits.ats_check || 3)) * 100}%` }}></div>
+                    <div className="h-full bg-[#CCFBF1]/500 rounded-full transition-all duration-1000" style={{ width: `${(((limits.ats_check || 3) - (usages.ats_check || 0)) / (limits.ats_check || 3)) * 100}%` }}></div>
                   </div>
                 </div>
 
                 <div className="space-y-2.5">
                   <div className="flex justify-between text-sm font-bold">
                     <span className="text-slate-800">Interview Preparations</span>
-                    <span className="text-blue-600 font-extrabold">{(limits.interview_prep || 3) - (usages.interview_prep || 0)}/{limits.interview_prep || 3}</span>
+                    <span className="text-[#0D9488] font-extrabold">{(limits.interview_prep || 3) - (usages.interview_prep || 0)}/{limits.interview_prep || 3}</span>
                   </div>
                   <div className="h-2.5 w-full bg-slate-100 rounded-full overflow-hidden">
-                    <div className="h-full bg-blue-500 rounded-full transition-all duration-1000" style={{ width: `${(((limits.interview_prep || 3) - (usages.interview_prep || 0)) / (limits.interview_prep || 3)) * 100}%` }}></div>
+                    <div className="h-full bg-[#CCFBF1]/500 rounded-full transition-all duration-1000" style={{ width: `${(((limits.interview_prep || 3) - (usages.interview_prep || 0)) / (limits.interview_prep || 3)) * 100}%` }}></div>
                   </div>
                 </div>
 
                 <div className="space-y-2.5">
                   <div className="flex justify-between text-sm font-bold">
                     <span className="text-slate-800">Resume Builds</span>
-                    <span className="text-emerald-600 font-extrabold">{(limits.resume_build || 3) - (usages.resume_build || 0)}/{limits.resume_build || 3}</span>
+                    <span className="text-[#0D9488] font-extrabold">{(limits.resume_build || 3) - (usages.resume_build || 0)}/{limits.resume_build || 3}</span>
                   </div>
                   <div className="h-2.5 w-full bg-slate-100 rounded-full overflow-hidden">
-                    <div className="h-full bg-emerald-500 rounded-full transition-all duration-1000" style={{ width: `${(((limits.resume_build || 3) - (usages.resume_build || 0)) / (limits.resume_build || 3)) * 100}%` }}></div>
+                    <div className="h-full bg-[#CCFBF1]/500 rounded-full transition-all duration-1000" style={{ width: `${(((limits.resume_build || 3) - (usages.resume_build || 0)) / (limits.resume_build || 3)) * 100}%` }}></div>
                   </div>
                 </div>
               </div>
@@ -307,8 +307,8 @@ export default function Dashboard() {
               {activities.map((activity, index) => (
                 <div key={activity._id} className={`p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-slate-50/80 transition-colors rounded-[24px] ${index !== activities.length - 1 ? 'border-b border-slate-50' : ''}`}>
                   <div className="flex items-center gap-5">
-                    <div className={`w-12 h-12 rounded-[16px] flex items-center justify-center shrink-0 shadow-inner ${activity.type === 'interview' ? 'bg-blue-50 border border-blue-100/50' : 'bg-violet-50 border border-violet-100/50'}`}>
-                      {activity.type === 'interview' ? <BrainCircuit className="w-5 h-5 text-blue-600" /> : <Target className="w-5 h-5 text-violet-600" />}
+                    <div className={`w-12 h-12 rounded-[16px] flex items-center justify-center shrink-0 shadow-inner ${activity.type === 'interview' ? 'bg-[#CCFBF1]/50 border border-[#CCFBF1]/50' : 'bg-[#CCFBF1]/50 border border-[#CCFBF1]/50'}`}>
+                      {activity.type === 'interview' ? <BrainCircuit className="w-5 h-5 text-[#0D9488]" /> : <Target className="w-5 h-5 text-[#0D9488]" />}
                     </div>
                     <div>
                       <h4 className="font-extrabold text-slate-900 text-base">
@@ -329,11 +329,11 @@ export default function Dashboard() {
                   </div>
                   <div className="shrink-0 flex items-center justify-end">
                     {activity.type === 'interview' ? (
-                      <Link to={`/interview-report/${activity._id}`} className="bg-white border border-slate-200 hover:border-violet-200 hover:text-violet-700 text-slate-600 px-6 py-3 rounded-xl text-sm font-bold transition-all shadow-sm text-center w-full sm:w-auto">
+                      <Link to={`/interview-report/${activity._id}`} className="bg-white border border-slate-200 hover:border-[#0D9488]/30 hover:text-[#0F766E] text-slate-600 px-6 py-3 rounded-xl text-sm font-bold transition-all shadow-sm text-center w-full sm:w-auto">
                         View Report
                       </Link>
                     ) : (
-                      <Link to={`/ats-report/${activity._id}`} className="bg-slate-50 border border-slate-200 hover:border-violet-200 hover:bg-white hover:text-violet-700 text-slate-700 px-6 py-3 rounded-xl text-sm font-bold transition-all shadow-sm text-center w-full sm:w-auto">
+                      <Link to={`/ats-report/${activity._id}`} className="bg-slate-50 border border-slate-200 hover:border-[#0D9488]/30 hover:bg-white hover:text-[#0F766E] text-slate-700 px-6 py-3 rounded-xl text-sm font-bold transition-all shadow-sm text-center w-full sm:w-auto">
                         View Scan
                       </Link>
                     )}
@@ -343,7 +343,7 @@ export default function Dashboard() {
 
               {loadingModal && (
                 <div className="flex justify-center p-6 shrink-0">
-                  <Loader2 className="w-6 h-6 text-violet-500 animate-spin" />
+                  <Loader2 className="w-6 h-6 text-[#0D9488] animate-spin" />
                 </div>
               )}
             </div>
@@ -353,7 +353,7 @@ export default function Dashboard() {
                 <button
                   onClick={handleModalLoadMore}
                   disabled={loadingModal}
-                  className="px-6 py-2.5 bg-violet-600 text-white rounded-xl text-sm font-bold hover:bg-violet-700 transition-colors shadow-lg shadow-violet-600/20 disabled:opacity-50"
+                  className="px-6 py-2.5 bg-[#0D9488] text-white rounded-xl text-sm font-bold hover:bg-[#0F766E] transition-colors shadow-lg shadow-violet-600/20 disabled:opacity-50"
                 >
                   Load More Activity
                 </button>

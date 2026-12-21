@@ -35,8 +35,8 @@ export const Hero = () => {
           transition={{ duration: 0.8, delay: 0.1, ease: smoothEase }}
           className="text-5xl sm:text-6xl md:text-[80px] lg:text-[100px] font-black tracking-tighter text-zinc-950 mb-6 md:mb-8 leading-[1.05] md:leading-[1.05] transform-gpu"
         >
-          The unfair advantage <br className="hidden md:block" />
-          for your <span className="block md:inline text-transparent bg-clip-text bg-gradient-to-r from-violet-600 to-blue-600">career.</span>
+          Build a resume that <br className="hidden md:block" />
+          gets you <span className="block md:inline text-[#0D9488]">noticed.</span>
         </motion.h1>
 
         {/* Subtitle */}
@@ -46,7 +46,7 @@ export const Hero = () => {
           transition={{ duration: 0.8, delay: 0.2, ease: smoothEase }}
           className="text-lg md:text-2xl text-zinc-500 mb-10 md:mb-12 max-w-2xl mx-auto leading-relaxed font-medium tracking-tight transform-gpu"
         >
-          Predictive AI that aligns your resume perfectly with enterprise ATS systems. Stop getting filtered out. Start getting interviews.
+          Create a clear, professional resume and prepare for your next opportunity with ResumeMate.
         </motion.p>
 
         {/* Elevated Action Buttons */}
@@ -73,13 +73,23 @@ export const Hero = () => {
             </motion.button>
           </Link>
           
-          <Link to="/ats-check" className="w-full sm:w-auto">
+          <Link to={user ? "/ats-check" : "/login"} className="w-full sm:w-auto">
             <motion.button
               whileHover={{ scale: 1.02, y: -2 }}
               whileTap={{ scale: 0.98 }}
               className="w-full px-8 md:px-10 py-4 md:py-5 bg-white border border-zinc-200 text-zinc-800 rounded-xl md:rounded-2xl font-bold flex items-center justify-center gap-2 shadow-[0_2px_10px_rgba(0,0,0,0.04)] hover:shadow-[0_10px_30px_rgba(0,0,0,0.08)] hover:border-zinc-300 transition-all text-base md:text-lg transform-gpu"
             >
               Check ATS Now
+            </motion.button>
+          </Link>
+
+          <Link to={user ? "/interview-prep" : "/login"} className="w-full sm:w-auto">
+            <motion.button
+              whileHover={{ scale: 1.02, y: -2 }}
+              whileTap={{ scale: 0.98 }}
+              className="w-full px-8 md:px-10 py-4 md:py-5 bg-white border border-[#334155]/20 text-[#0F172A] rounded-xl md:rounded-2xl font-bold flex items-center justify-center gap-2 hover:border-[#0D9488] hover:text-[#0D9488] transition-all text-base md:text-lg transform-gpu"
+            >
+              Interview Preparation
             </motion.button>
           </Link>
         </motion.div>

@@ -32,9 +32,9 @@ export default function AtsReportView() {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-[#FAFAFC] flex flex-col items-center justify-center">
+      <div className="min-h-screen bg-[#F8FAFC] flex flex-col items-center justify-center">
         <Navbar />
-        <Loader2 className="w-10 h-10 animate-spin text-violet-600 mb-4" />
+        <Loader2 className="w-10 h-10 animate-spin text-teal-600 mb-4" />
         <p className="text-zinc-500 font-bold">Loading your ATS deep scan...</p>
       </div>
     );
@@ -42,10 +42,10 @@ export default function AtsReportView() {
 
   if (!data) {
     return (
-      <div className="min-h-screen bg-[#FAFAFC] flex flex-col items-center justify-center">
+      <div className="min-h-screen bg-[#F8FAFC] flex flex-col items-center justify-center">
         <Navbar />
         <h2 className="text-2xl font-black text-zinc-900 mb-2">Report Not Found</h2>
-        <Link to="/dashboard" className="text-violet-600 font-bold hover:underline">Return to Dashboard</Link>
+        <Link to="/dashboard" className="text-teal-600 font-bold hover:underline">Return to Dashboard</Link>
       </div>
     );
   }
@@ -53,7 +53,7 @@ export default function AtsReportView() {
   const result = data.report;
 
   return (
-    <div className="min-h-screen bg-[#FAFAFC] text-zinc-900 font-sans selection:bg-violet-200 selection:text-violet-900 flex flex-col">
+    <div className="min-h-screen bg-[#F8FAFC] text-zinc-900 font-sans selection:bg-[#CCFBF1] selection:text-[#0F766E] flex flex-col">
       <Navbar />
       <main className="flex-grow pt-28 md:pt-36 pb-20 px-4 sm:px-6 max-w-4xl mx-auto w-full relative z-10">
         <Link to="/dashboard" className="inline-flex items-center gap-2 text-sm font-bold text-zinc-500 hover:text-zinc-900 mb-8 transition-colors group">
@@ -62,8 +62,8 @@ export default function AtsReportView() {
 
         <div className="bg-white rounded-[32px] p-6 sm:p-10 shadow-[0_8px_30px_rgb(0,0,0,0.02)] border border-slate-100/80 mb-8">
             <div className="flex items-center gap-4 mb-2">
-               <div className="w-12 h-12 rounded-[16px] bg-violet-50 flex items-center justify-center shrink-0 border border-violet-100/50 shadow-inner">
-                  <Target className="w-6 h-6 text-violet-600" />
+               <div className="w-12 h-12 rounded-[16px] bg-teal-50 flex items-center justify-center shrink-0 border border-teal-100/50 shadow-inner">
+                  <Target className="w-6 h-6 text-teal-600" />
                </div>
                <div>
                  <h1 className="text-2xl sm:text-3xl font-black text-slate-900">ATS Scan Result</h1>
@@ -77,7 +77,7 @@ export default function AtsReportView() {
             animate={{ opacity: 1, y: 0 }}
             className="bg-white/80 backdrop-blur-xl p-6 sm:p-10 rounded-[32px] shadow-[0_8px_40px_rgba(0,0,0,0.04)] border border-white relative overflow-hidden"
         >
-            <div className="absolute top-0 right-0 w-64 h-64 bg-violet-50/50 rounded-full blur-3xl -z-10 translate-x-1/2 -translate-y-1/2 pointer-events-none"></div>
+            <div className="absolute top-0 right-0 w-64 h-64 bg-teal-50/50 rounded-full blur-3xl -z-10 translate-x-1/2 -translate-y-1/2 pointer-events-none"></div>
 
             <div className="flex flex-col sm:flex-row items-center gap-8 mb-10">
                 <div className="relative w-36 h-36 flex items-center justify-center shrink-0">
@@ -147,16 +147,16 @@ export default function AtsReportView() {
 
                 {/* Suggestions */}
                 <div 
-                   className="bg-blue-50/80 border border-blue-100 rounded-[24px] p-6 shadow-sm hover:shadow-md transition-all cursor-pointer group relative overflow-hidden"
+                   className="bg-teal-50/80 border border-teal-100 rounded-[24px] p-6 shadow-sm hover:shadow-md transition-all cursor-pointer group relative overflow-hidden"
                    onClick={() => setViewMoreContent({ title: 'Actionable Suggestions', content: result.suggestions, color: 'blue' })}
                 >
                   <div className="flex justify-between items-center mb-3">
-                     <h4 className="font-extrabold text-blue-900 text-lg flex items-center gap-2">
-                         <div className="w-2 h-2 rounded-full bg-blue-500"></div> Actionable Suggestions
+                     <h4 className="font-extrabold text-teal-900 text-lg flex items-center gap-2">
+                         <div className="w-2 h-2 rounded-full bg-teal-500"></div> Actionable Suggestions
                      </h4>
-                     <span className="text-xs font-bold text-blue-600 uppercase opacity-0 group-hover:opacity-100 transition-opacity bg-blue-100 px-3 py-1 rounded-full">View Full</span>
+                     <span className="text-xs font-bold text-teal-600 uppercase opacity-0 group-hover:opacity-100 transition-opacity bg-teal-100 px-3 py-1 rounded-full">View Full</span>
                   </div>
-                  <p className="text-sm text-blue-800 leading-relaxed whitespace-pre-wrap font-medium line-clamp-4">{result.suggestions}</p>
+                  <p className="text-sm text-teal-800 leading-relaxed whitespace-pre-wrap font-medium line-clamp-4">{result.suggestions}</p>
                 </div>
             </div>
         </motion.div>
@@ -179,13 +179,13 @@ export default function AtsReportView() {
               exit={{ opacity: 0, scale: 0.95, y: 10 }}
               className={`relative z-10 bg-white rounded-[32px] w-full max-w-2xl p-8 shadow-2xl border-2 ${
                  viewMoreContent.color === 'amber' ? 'border-amber-100' : 
-                 viewMoreContent.color === 'blue' ? 'border-blue-100' : 
+                 viewMoreContent.color === 'blue' ? 'border-teal-100' : 
                  'border-green-100'
                }`}
             >
               <h3 className={`text-2xl font-black mb-6 ${
                  viewMoreContent.color === 'amber' ? 'text-amber-900' : 
-                 viewMoreContent.color === 'blue' ? 'text-blue-900' : 
+                 viewMoreContent.color === 'blue' ? 'text-teal-900' : 
                  'text-green-900'
                }`}>
                 {viewMoreContent.title}
@@ -193,7 +193,7 @@ export default function AtsReportView() {
               <div className="max-h-[60vh] overflow-y-auto pr-2 custom-scrollbar">
                 <div className={`text-base leading-relaxed font-medium space-y-4 ${
                    viewMoreContent.color === 'amber' ? 'text-amber-900' : 
-                   viewMoreContent.color === 'blue' ? 'text-blue-900' : 
+                   viewMoreContent.color === 'blue' ? 'text-teal-900' : 
                    'text-green-900'
                  }`}>
                   {viewMoreContent.content?.split(/\n+/).filter(line => line.trim()).map((line, i) => (

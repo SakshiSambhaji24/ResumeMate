@@ -111,7 +111,7 @@ export const DemoPreview = () => {
                       <BrainCircuit className="w-4 h-4 md:w-5 md:h-5 text-violet-300" />
                     </div>
                     <div>
-                      <h4 className="text-xs md:text-sm font-bold text-white mb-1 md:mb-2">Curixo AI Suggestion</h4>
+                      <h4 className="text-xs md:text-sm font-bold text-white mb-1 md:mb-2">ResumeMate Suggestion</h4>
                       <p className="text-xs md:text-sm text-zinc-400 leading-relaxed font-medium">
                         Missing the keyword <span className="text-white font-bold px-1.5 py-0.5 bg-white/10 rounded mx-0.5">"React Native"</span> which appears 3 times in the JD. Consider updating your latest role.
                       </p>

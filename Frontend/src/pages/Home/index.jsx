@@ -1,9 +1,5 @@
 import React, { useEffect } from 'react';
 import { Hero } from './Hero';
-import { FeaturesBento } from './FeaturesBento';
-import { Workflow } from './Workflow';
-import { DemoPreview } from './DemoPreview';
-import { CTASection } from './CTASection';
 import { Navbar } from '../../components/layout/Navbar';
 import { Footer } from '../../components/layout/Footer';
 import SEO from '../../components/SEO';
@@ -21,10 +17,6 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
-        <FeaturesBento />
-        <Workflow />
-        <DemoPreview />
-        <CTASection />
       </main>
       <Footer />
     </div>
